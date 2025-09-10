@@ -1,0 +1,110 @@
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+} */
+
+.container {
+  max-width: 600px;
+  width: 100%;
+  background: #3d3d42;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+header {
+  background: #3d3d42;
+  color: rgb(120, 217, 244);
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.content {
+  padding: 25px;
+}
+
+h2 {
+  color: #2575fc;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  position: relative;
+  padding-bottom: 8px;
+}
+
+h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  border-radius: 2px;
+}
+
+p {
+  line-height: 1.5;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+.key-points {
+  margin-top: 20px;
+  background: #3d3d42;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.key-points h3 {
+  color: #2575fc;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.key-points ul {
+  padding-left: 20px;
+}
+
+.key-points li {
+  margin-bottom: 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #3d3d42;
+  color: #6c757d;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 500px) {
+  .content {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "identifier": "android-capability",
+  "description": "Capability for Android apps",
+  "platforms": [
+    "android"
+  ],
+  "permissions": [
+    "core:default",
+    "fs:default"
+  ],
+  "tauri": {
+    "allowlist": {
+      "fs": {
+        "scope": [
+          "$APPDATA/*",
+          "$DESKTOP/*"
+        ]
+      }
+    }
+  }
+}

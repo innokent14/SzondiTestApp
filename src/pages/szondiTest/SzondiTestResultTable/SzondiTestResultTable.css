@@ -1,0 +1,23 @@
+.chart-container {
+  margin: auto;
+  border-radius: 5%;
+  background-color: rgb(47, 48, 54);
+  height: 300px;
+}
+
+.bar {
+  border-radius: 10px;
+  fill: steelblue;
+  /* transition: height 0ss ease-in-out; */
+}
+
+.bar:hover {
+  fill: royalblue;
+}
+
+.svg-table {
+  display: block;
+  height: 300px;
+  align-self: center;
+  
+}

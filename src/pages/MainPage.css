@@ -1,0 +1,23 @@
+.test-link {
+  font-size: 26px;
+  color: #000000;
+  background-color: #f9c73d;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 25px;
+}
+
+.title {
+  color: #f9c73d;
+  padding-bottom: 100px;
+}
+
+.shift {
+  margin-top: 150px;
+  font-size: 24px;
+  size: 24px;
+}
+
+.history {
+  margin-bottom: 50px;
+}
